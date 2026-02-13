@@ -1,0 +1,63 @@
+/* NAVBAR */
+
+.searchbar .form-control,
+.searchbar .btn {
+  border: 1px solid #0d6efd !important;
+}
+
+.searchbar .form-control {
+  border-right: none !important;
+}
+
+.searchbar .btn:hover {
+  background-color: #f8f9fa;
+  color: #0d6efd;
+}
+
+/* GENERICHE */
+nav {
+  background-color: yellow;
+}
+
+body {
+  background-color: blue;
+}
+
+footer {
+  background: blue;
+}
+
+/* DETAILS */
+
+.detailed-weather-card {
+  background: linear-gradient(135deg, #e0f2f7 0%, #bbdefb 100%);
+  border: none !important;
+  color: #212529;
+}
+
+.detailed-weather-card .card-header {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.detailed-weather-card .card-footer {
+  background-color: rgba(255, 255, 255, 0.8);
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.detailed-weather-card .temp-display {
+  font-size: 8rem; /* Temperatura enorme */
+  font-weight: 700;
+  line-height: 0.9;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.detailed-weather-card .detail-item {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+}
+.detailed-weather-card .detail-item:last-child {
+  border-bottom: none;
+}
