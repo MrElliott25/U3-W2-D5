@@ -7,7 +7,7 @@ const MeteoFooter = () => {
         <Row>
           <Col className="text-center">
             <p className="text-white mb-0 sm-small">
-              <strong>Epi-Weather</strong> - &copy; {new Date().getFullYear()}
+              <strong className="pe-3">Epi-Weather</strong> &copy; {new Date().getFullYear()}
             </p>
           </Col>
         </Row>

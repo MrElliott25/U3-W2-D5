@@ -106,7 +106,7 @@ const Details = () => {
               <Row className="g-0">
                 <Col
                   md={5}
-                  className="d-flex flex-column justify-content-center align-items-center p-5 border-end bg-light bg-opacity-50"
+                  className="d-flex flex-column justify-content-center align-items-center p-3 p-md-5 border-end bg-light bg-opacity-50"
                 >
                   <img
                     src={`http://openweathermap.org/img/wn/${currentData.weather[0].icon}@4x.png`}
@@ -124,7 +124,7 @@ const Details = () => {
                   </div>
                 </Col>
 
-                <Col md={7} className="p-5">
+                <Col md={7} className="p-3 p-md-5">
                   <h5
                     className="text-primary fw-bold mb-4 border-bottom pb-2 text-uppercase"
                     style={{ letterSpacing: "1px" }}
